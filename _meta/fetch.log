@@ -1,0 +1,207 @@
+--2026-05-02 23:08:30--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/buriki-one_index.htm
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 7468 (7.3K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki-one_index.htm’
+
+     0K .......                                               100% 1.39G=0s
+
+2026-05-02 23:08:30 (1.39 GB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki-one_index.htm’ saved [7468/7468]
+
+--2026-05-02 23:08:31--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/kabe_map.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20130711102157id_/http://www.neogeo.co.jp/buriki-one/kabe_map.gif [following]
+--2026-05-02 23:08:32--  https://web.archive.org/web/20130711102157id_/http://www.neogeo.co.jp/buriki-one/kabe_map.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:08:32 ERROR 404: Not Found.
+
+--2026-05-02 23:08:33--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/buriki_logo.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612161035id_/http://www.neogeo.co.jp/buriki-one/buriki_logo.gif [following]
+--2026-05-02 23:08:34--  https://web.archive.org/web/20010612161035id_/http://www.neogeo.co.jp/buriki-one/buriki_logo.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 28908 (28K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki_logo.gif’
+
+     0K .......... .......... ........                        100%  248M=0s
+
+2026-05-02 23:08:34 (248 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki_logo.gif’ saved [28908/28908]
+
+--2026-05-02 23:08:35--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/bye_bye.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612162810id_/http://www.neogeo.co.jp/buriki-one/bye_bye.jpg [following]
+--2026-05-02 23:08:36--  https://web.archive.org/web/20010612162810id_/http://www.neogeo.co.jp/buriki-one/bye_bye.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 25854 (25K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/bye_bye.jpg’
+
+     0K .......... .......... .....                           100% 7.33M=0.003s
+
+2026-05-02 23:08:36 (7.33 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/bye_bye.jpg’ saved [25854/25854]
+
+--2026-05-02 23:08:37--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/rireki/rireki.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814035918id_/http://www.neogeo.co.jp/buriki-one/rireki/rireki.htm [following]
+--2026-05-02 23:08:38--  https://web.archive.org/web/20010814035918id_/http://www.neogeo.co.jp/buriki-one/rireki/rireki.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:08:39 ERROR 404: Not Found.
+
+--2026-05-02 23:08:39--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/q_a/q_a.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814034534id_/http://www.neogeo.co.jp/buriki-one/q_a/q_a.htm [following]
+--2026-05-02 23:08:40--  https://web.archive.org/web/20010814034534id_/http://www.neogeo.co.jp/buriki-one/q_a/q_a.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:08:40 ERROR 404: Not Found.
+
+--2026-05-02 23:08:41--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/snkshusai.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612175528id_/http://www.neogeo.co.jp/buriki-one/snkshusai.gif [following]
+--2026-05-02 23:08:43--  https://web.archive.org/web/20010612175528id_/http://www.neogeo.co.jp/buriki-one/snkshusai.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5089 (5.0K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/snkshusai.gif’
+
+     0K ....                                                  100%  539M=0s
+
+2026-05-02 23:08:43 (539 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/snkshusai.gif’ saved [5089/5089]
+
+--2026-05-02 23:08:44--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/buriki_girl/buriki_girl.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001117002900id_/http://www.neogeo.co.jp/buriki-one/buriki_girl/buriki_girl.htm [following]
+--2026-05-02 23:08:45--  https://web.archive.org/web/20001117002900id_/http://www.neogeo.co.jp/buriki-one/buriki_girl/buriki_girl.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 5559 (5.4K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki_girl/buriki_girl.htm’
+
+     0K .....                                                 100%  757M=0s
+
+2026-05-02 23:08:45 (757 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/buriki_girl/buriki_girl.htm’ saved [5559/5559]
+
+--2026-05-02 23:08:46--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/ani_girl_kettei.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612155821id_/http://www.neogeo.co.jp/buriki-one/ani_girl_kettei.gif [following]
+--2026-05-02 23:08:47--  https://web.archive.org/web/20010612155821id_/http://www.neogeo.co.jp/buriki-one/ani_girl_kettei.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 36725 (36K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/ani_girl_kettei.gif’
+
+     0K .......... .......... .......... .....                100% 98.1M=0s
+
+2026-05-02 23:08:47 (98.1 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/ani_girl_kettei.gif’ saved [36725/36725]
+
+--2026-05-02 23:08:48--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/gaiyou/gaiyou.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814030938id_/http://www.neogeo.co.jp/buriki-one/gaiyou/gaiyou.htm [following]
+--2026-05-02 23:08:49--  https://web.archive.org/web/20010814030938id_/http://www.neogeo.co.jp/buriki-one/gaiyou/gaiyou.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:08:49 ERROR 404: Not Found.
+
+--2026-05-02 23:08:50--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/rule/rule.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814040906id_/http://www.neogeo.co.jp/buriki-one/rule/rule.htm [following]
+--2026-05-02 23:08:51--  https://web.archive.org/web/20010814040906id_/http://www.neogeo.co.jp/buriki-one/rule/rule.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:08:53 ERROR 404: Not Found.
+
+--2026-05-02 23:08:53--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/system/system.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010618144821id_/http://www.neogeo.co.jp/buriki-one/system/system.htm [following]
+--2026-05-02 23:08:57--  https://web.archive.org/web/20010618144821id_/http://www.neogeo.co.jp/buriki-one/system/system.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2244 (2.2K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/system/system.htm’
+
+     0K ..                                                    100%  535M=0s
+
+2026-05-02 23:08:58 (535 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/system/system.htm’ saved [2244/2244]
+
+--2026-05-02 23:08:59--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/interview/interview.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814032313id_/http://www.neogeo.co.jp/buriki-one/interview/interview.htm [following]
+--2026-05-02 23:08:59--  https://web.archive.org/web/20010814032313id_/http://www.neogeo.co.jp/buriki-one/interview/interview.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:09:00 ERROR 404: Not Found.
+
+--2026-05-02 23:09:00--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/maruhi/maruhi.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814033705id_/http://www.neogeo.co.jp/buriki-one/maruhi/maruhi.htm [following]
+--2026-05-02 23:09:01--  https://web.archive.org/web/20010814033705id_/http://www.neogeo.co.jp/buriki-one/maruhi/maruhi.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:09:02 ERROR 404: Not Found.
+
+--2026-05-02 23:09:02--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/waza/waza_index.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814045238id_/http://www.neogeo.co.jp/buriki-one/waza/waza_index.htm [following]
+--2026-05-02 23:09:03--  https://web.archive.org/web/20010814045238id_/http://www.neogeo.co.jp/buriki-one/waza/waza_index.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:09:04 ERROR 404: Not Found.
+
+--2026-05-02 23:09:04--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/silber/silber.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010814042816id_/http://www.neogeo.co.jp/buriki-one/silber/silber.htm [following]
+--2026-05-02 23:09:05--  https://web.archive.org/web/20010814042816id_/http://www.neogeo.co.jp/buriki-one/silber/silber.htm
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-02 23:09:06 ERROR 404: Not Found.
+
+--2026-05-02 23:09:06--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/gai_stand_up.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612164343id_/http://www.neogeo.co.jp/buriki-one/gai_stand_up.jpg [following]
+--2026-05-02 23:09:07--  https://web.archive.org/web/20010612164343id_/http://www.neogeo.co.jp/buriki-one/gai_stand_up.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 14603 (14K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/gai_stand_up.jpg’
+
+     0K .......... ....                                       100%  109M=0s
+
+2026-05-02 23:09:08 (109 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/gai_stand_up.jpg’ saved [14603/14603]
+
+--2026-05-02 23:09:08--  https://web.archive.org/web/20010807222918id_/http://www.neogeo.co.jp/buriki-one/snk_b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010612174610id_/http://www.neogeo.co.jp/buriki-one/snk_b.gif [following]
+--2026-05-02 23:09:10--  https://web.archive.org/web/20010612174610id_/http://www.neogeo.co.jp/buriki-one/snk_b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 1477 (1.4K) [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/snk_b.gif’
+
+     0K .                                                     100%  704M=0s
+
+2026-05-02 23:09:10 (704 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/buriki-one/.cache/wget/web.archive.org/web/20010807222918id_/http:/www.neogeo.co.jp/buriki-one/snk_b.gif’ saved [1477/1477]
+
+FINISHED --2026-05-02 23:09:10--
+Total wall clock time: 41s
+Downloaded: 9 files, 125K in 0.004s (30.6 MB/s)
